@@ -1,10 +1,14 @@
 # Bitcoin Blockchain from Scratch with Python
 
-A beginner-friendly implementation of a Bitcoin-inspired blockchain in Python, built while exploring how Bitcoin works under the hood.
+A beginner-friendly implementation of a Bitcoin-inspired blockchain in Python, built while exploring how blockchain technology works under the hood.
+
+This project follows my journey of understanding blockchain fundamentals by implementing them step by step.
 
 ## 🚧 Project Status
 
-Currently under development. Building the core blockchain structure and exploring Proof of Work mining.
+**Under development.**
+
+Currently working on the core blockchain structure, block mining, and persistent data storage.
 
 ## ✅ Implemented So Far
 
@@ -13,16 +17,26 @@ Currently under development. Building the core blockchain structure and explorin
 - [x] Blockchain initialization
 - [x] Genesis block creation
 - [x] SHA-256 double hashing utility (`hash256`)
-- [x] Merkle root generation for transaction data
+- [x] Transaction data hashing
 - [x] Initial Proof of Work mining integration
+- [x] JSON-based blockchain database implementation (currently testing)
+
+## 🔨 Currently Exploring
+
+- [ ] Complete Proof of Work implementation and validation
+- [ ] Merkle tree construction
+- [ ] Blockchain validation
+- [ ] Transaction handling
+- [ ] Wallet creation and key management
+- [ ] Peer-to-peer networking
 
 ## 🛠️ Tech Stack
 
-- Python
-- Flask (planned / tutorial dependencies)
-- NumPy and Pandas (installed in development environment)
-- PyCryptodome
-- Git & GitHub
+- **Python** – Core implementation
+- **JSON** – Local blockchain data storage
+- **Git & GitHub** – Version control
+
+Additional dependencies used throughout the tutorial are listed in `requirements.txt`.
 
 ## 📂 Project Structure
 
@@ -31,15 +45,19 @@ Bitcoin/
 ├── Blockchain/
 │   └── Backend/
 │       ├── core/
+│       │   ├── database/
+│       │   │   └── database.py
 │       │   ├── block.py
 │       │   ├── blockheader.py
 │       │   └── blockchain.py
 │       └── util/
 │           ├── __init__.py
 │           └── util.py
+├── data/                  # Generated blockchain data
 ├── demo.py
 ├── requirements.txt
-└── .gitignore
+├── .gitignore
+└── README.md
 ```
 
 ## ⚙️ Setup
@@ -47,7 +65,7 @@ Bitcoin/
 Clone the repository:
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/dipikapandit/Blockchain-from-scratch.git
 cd Bitcoin
 ```
 
@@ -72,10 +90,11 @@ pip install -r requirements.txt
 ## 🎯 Learning Goals
 
 - Understand how blocks and block headers work.
-- Explore cryptographic hashing.
+- Explore cryptographic hashing and Merkle trees.
 - Understand Proof of Work and nonce generation.
-- Learn how blockchain validation and consensus work.
-- Eventually explore wallets, transactions, and peer-to-peer networking.
+- Learn how blockchain data is stored and validated.
+- Explore consensus mechanisms.
+- Eventually implement wallets, transactions, and peer-to-peer networking.
 
 ## 📌 Disclaimer
 
