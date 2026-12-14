@@ -8,10 +8,11 @@ This project follows my journey of understanding blockchain fundamentals by impl
 
 **Under development.**
 
-Currently working on the core blockchain structure, block mining, and persistent data storage.
+Currently exploring blockchain fundamentals, cryptographic operations, and Bitcoin address generation.
 
 ## ✅ Implemented So Far
 
+### Blockchain Fundamentals
 - [x] Block structure
 - [x] Block header implementation
 - [x] Blockchain initialization
@@ -21,13 +22,20 @@ Currently working on the core blockchain structure, block mining, and persistent
 - [x] Initial Proof of Work mining integration
 - [x] JSON-based blockchain database implementation (currently testing)
 
+### Cryptography & Bitcoin Addresses
+- [x] Elliptic Curve Cryptography fundamentals
+- [x] Elliptic curve point implementation
+- [x] Private key generation
+- [x] Public key generation
+- [x] Basic Bitcoin address generation
+
 ## 🔨 Currently Exploring
 
 - [ ] Complete Proof of Work implementation and validation
 - [ ] Merkle tree construction
 - [ ] Blockchain validation
-- [ ] Transaction handling
-- [ ] Wallet creation and key management
+- [ ] Transaction handling and verification
+- [ ] Extended wallet functionality and key management
 - [ ] Peer-to-peer networking
 
 ## 🛠️ Tech Stack
@@ -43,22 +51,32 @@ Additional dependencies used throughout the tutorial are listed in `requirements
 ```text
 Bitcoin/
 ├── Blockchain/
-│   └── Backend/
-│       ├── core/
-│       │   ├── database/
-│       │   │   └── database.py
-│       │   ├── block.py
-│       │   ├── blockheader.py
-│       │   └── blockchain.py
-│       └── util/
-│           ├── __init__.py
-│           └── util.py
-├── data/                  # Generated blockchain data
-├── demo.py
-├── requirements.txt
+│   ├── Backend/
+│   │   ├── core/
+│   │   │   ├── EllepticCurve/
+│   │   │   │   ├── EllepticCurve.py
+│   │   │   │   ├── FieldElement.py
+│   │   │   │   ├── Point.py
+│   │   │   │   ├── Sha256Field.py
+│   │   │   │   ├── op.py
+│   │   │   │   └── test.py
+│   │   │   ├── database/
+│   │   │   ├── block.py
+│   │   │   ├── blockchain.py
+│   │   │   └── blockheader.py
+│   │   └── util/
+│   │       ├── __init__.py
+│   │       └── util.py
+│   └── client/
+│       └── account.py
+├── data/
 ├── .gitignore
-└── README.md
+├── README.md
+├── demo.py
+└── requirements.txt
 ```
+
+*Project structure is evolving as new components are implemented.*
 
 ## ⚙️ Setup
 
@@ -66,7 +84,7 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/dipikapandit/Blockchain-from-scratch.git
-cd Bitcoin
+cd Blockchain-from-scratch
 ```
 
 Create a virtual environment:
@@ -92,6 +110,8 @@ pip install -r requirements.txt
 - Understand how blocks and block headers work.
 - Explore cryptographic hashing and Merkle trees.
 - Understand Proof of Work and nonce generation.
+- Learn the fundamentals of Elliptic Curve Cryptography.
+- Understand private keys, public keys, and Bitcoin address generation.
 - Learn how blockchain data is stored and validated.
 - Explore consensus mechanisms.
 - Eventually implement wallets, transactions, and peer-to-peer networking.
